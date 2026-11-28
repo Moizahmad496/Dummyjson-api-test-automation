@@ -1,0 +1,89 @@
+{
+    "name": "QA Environment",
+    "values": [
+      {
+        "key": "baseURL",
+        "value": "https://dummyjson.com",
+        "type": "default",
+        "enabled": true
+      },
+      {
+        "key": "baseURL_1",
+        "value": "https://dummyjson.com",
+        "type": "default",
+        "enabled": true
+      },
+      {
+        "key": "productId",
+        "value": "",
+        "type": "any",
+        "enabled": true
+      },
+      {
+        "key": "productTitle",
+        "value": "",
+        "type": "any",
+        "enabled": true
+      },
+      {
+        "key": "totalProducts",
+        "value": "",
+        "type": "any",
+        "enabled": true
+      },
+      {
+        "key": "accessToken",
+        "value": "",
+        "type": "any",
+        "enabled": true
+      },
+      {
+        "key": "refreshToken",
+        "value": "",
+        "type": "any",
+        "enabled": true
+      },
+      {
+        "key": "authenticatedUserId",
+        "value": "",
+        "type": "any",
+        "enabled": true
+      },
+      {
+        "key": "userId",
+        "value": "",
+        "type": "default",
+        "enabled": true
+      },
+      {
+        "key": "cartid",
+        "value": "",
+        "type": "default",
+        "enabled": true
+      },
+      {
+        "key": "cartUserId",
+        "value": "",
+        "type": "default",
+        "enabled": true
+      },
+      {
+        "key": "quantity",
+        "value": "",
+        "type": "default",
+        "enabled": true
+      },
+      {
+        "key": "createdCartId",
+        "value": "",
+        "type": "default",
+        "enabled": true
+      },
+      {
+        "key": "updateQuantity",
+        "value": "",
+        "type": "default",
+        "enabled": true
+      }
+    ]
+  }

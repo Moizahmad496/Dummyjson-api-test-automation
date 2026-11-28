@@ -1,0 +1,13 @@
+
+# Keep actual Postman environment files private
+environment/*.postman_environment.json
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# macOS system files
+.DS_Store
+
+# Log files
+*.log
