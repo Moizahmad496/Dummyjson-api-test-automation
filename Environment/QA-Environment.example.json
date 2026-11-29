@@ -3,7 +3,7 @@
     "values": [
       {
         "key": "baseURL",
-        "value": "https://dummyjson.com",
+        "value": "https://dummyjson.com/products",
         "type": "default",
         "enabled": true
       },
