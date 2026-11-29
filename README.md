@@ -122,7 +122,7 @@ newman run collection/DummyJSON-API-Automation.postman_collection.json -e enviro
 The API automation collection is executed using Newman, with HTML reports generated through the HTML Extra reporter.
 
 ### Execution Summary
-![Newman Report Summary](Screenshots/newman-report-summary.png)
+![Newman Report Summary](Screenshots/newman-report-summary.png.png)
 
 ### Detailed Test Results
 ![Newman Test Details](Screenshots/newman-report-testdetails.png.png)
