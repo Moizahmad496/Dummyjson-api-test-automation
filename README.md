@@ -118,9 +118,14 @@ newman run collection/DummyJSON-API-Automation.postman_collection.json -e enviro
 
 ## Test Execution Report
 
-The Newman HTML Extra Reporter generates an interactive HTML report containing request execution details, assertion results, response times, and failure information.
 
-See the `reports` folder for the sample execution report.
+The API automation collection is executed using Newman, with HTML reports generated through the HTML Extra reporter.
+
+### Execution Summary
+![Newman Report Summary](screenshots/newman-report-summary.png)
+
+### Detailed Test Results
+![Newman Test Details](screenshots/newman-report-testdetails.png.png)
 
 ## Important Note About DummyJSON
 
