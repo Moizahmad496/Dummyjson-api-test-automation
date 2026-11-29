@@ -57,13 +57,13 @@
       },
       {
         "key": "cartid",
-        "value": "",
+        "value": "10",
         "type": "default",
         "enabled": true
       },
       {
         "key": "cartUserId",
-        "value": "",
+        "value": "5",
         "type": "default",
         "enabled": true
       },
