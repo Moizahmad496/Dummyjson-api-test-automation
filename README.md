@@ -1,3 +1,4 @@
+![Newman API Automation](https://github.com/Moizahmad496/Dummyjson-api-test-automation/actions/workflows/newman-api-tests.yml/badge.svg)
 # DummyJSON API Test Automation
 
 An API testing and automation project built using **Postman, JavaScript, Newman, and Newman HTML Extra Reporter**. This project demonstrates API validation, positive and negative testing, dynamic data handling, request chaining, and command-line test execution.
